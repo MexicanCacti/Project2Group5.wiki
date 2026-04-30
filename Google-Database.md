@@ -9,6 +9,9 @@ Note: (c) = Collection, (d) = document
 users(c) -> [username](d) -> images & pages & stories & characters (c) -> (d) for each collection item
 <img width="1539" height="232" alt="image" src="https://github.com/user-attachments/assets/a2c3bd25-7a4b-42e4-9e1e-861b4875df4c" />
 
+<img width="1920" height="850" alt="image" src="https://github.com/user-attachments/assets/d9137bf0-563c-41e7-8e2e-1229569046d4" />
+
+
 ### Explanation of the most important/used fields
 #### users -> Self-explanatory, each new user in the system gets a document whose key is their username
 
