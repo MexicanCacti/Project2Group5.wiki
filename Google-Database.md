@@ -53,4 +53,30 @@ key = storyID
 * pageList -> Stores a list of pageIDs for looking up the pages in the story
 * title
 
+# Part 2:
+## Add Example:
+### Creating a Story
+* <img width="800" height="600" alt="Screenshot 2026-04-30 103859" src="https://github.com/user-attachments/assets/eb59951a-3d2b-4fe3-9907-d0f42ba03272" />
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/01b27427-e5d0-4f26-9d3f-ea53e142c853" />
+
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/8b959f68-81ca-4912-95b7-a6c520b254bc" />
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/e2b114d5-b885-4604-b15e-80fb71ba5585" />
+* <img width="800" height="600" alt="Screenshot 2026-04-30 104505" src="https://github.com/user-attachments/assets/a7782dc4-acae-4c3c-8d27-8418e58b8360" />
+
+## Update Example:
+### Updating alias
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/3a3e5d61-eec0-4019-92ca-de307a6f1301" />
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/25757eb7-cdbc-46d3-a5e0-4102e39f2a66" />
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/a51f84e6-b0c8-4fce-91eb-7c61b6807b7f" />
+
+## Remove Example:
+### Delete a story
+* <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/67c97485-7b13-4508-89fe-544ae544be11" />
+* <img width="804" height="258" alt="image" src="https://github.com/user-attachments/assets/f134494f-8bc8-4687-ac42-aa15bb562c93" />
+* <img width="843" height="447" alt="image" src="https://github.com/user-attachments/assets/f8ccc352-c12b-4414-b469-c4ae9eab4d03" />
+* <img width="805" height="594" alt="image" src="https://github.com/user-attachments/assets/55443e9b-1bb6-4fdb-aaa7-5f22ea3b2a57" />
+Note: For brevity, the entire function definition wasn't shown, just the database call to remove the pages
+
+
+
 
