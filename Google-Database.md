@@ -31,13 +31,13 @@ key = sourceID
 * alias -> How the user refers to the image when creating stories
 * publicUrl -> Access to the publicUrl allows the retrieval of images from cloud storage (Firebase Storage)
 
-### Characters -> Every character the character uploads has a document that is stored in this collection. Contains the following fields:
+#### Characters -> Every character the character uploads has a document that is stored in this collection. Contains the following fields:
 
 key = characterID
 * sourceID -> For looking up the image associated with the character
 * storyList -> List of storyIDs the character is a part of
 
-### Pages -> Every page that is created in a story is stored in this collection. Contains the following fields:
+#### Pages -> Every page that is created in a story is stored in this collection. Contains the following fields:
 
 key = pageID
 * audioPrompt -> The text input the user gave to generate the page's image
